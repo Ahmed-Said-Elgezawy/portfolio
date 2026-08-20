@@ -119,7 +119,7 @@
   object-fit: cover;
   z-index: -1;
 }
-.home .home-content .img-con:after{
+/* .home .home-content .img-con:after{
   content: "";
   position: absolute;
   bottom: 0;
@@ -127,7 +127,7 @@
   width: 100%;
   height: 2rem;
   background-color: var(--white-color);
-}
+} */
 .home .home-content .mydata-con{
   position: absolute;
   left: 0;
@@ -180,7 +180,8 @@
 .home .home-content .mydata-con .mydata-content  .svgInfo{
   position: absolute;
   right: -27.5px;
-  bottom: 2rem;
+  /* bottom: 2rem; */
+  bottom: 0;
 }
 .home .home-content .mydata-con .info-con h2{
     font-size: clamp(1.1rem, 5vw, 2.5rem);
@@ -263,7 +264,8 @@
 .home .home-content .part-right .part-content .svgBottom{
   position: absolute;
   left: -40px;
-  bottom: 2rem;
+  /* bottom: 2rem; */
+  bottom: 0;
 }
 .home .home-content .part-right .part-content .svgTop{
   position: absolute;
@@ -300,13 +302,14 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: var(--white-color);
+
 }
 .about .about-content{
-  width: 100%;
-  height: 100%;
+  width: 70%;
+  height: 50%;
   position: relative;
   overflow: hidden;
+  background-color: var(--white-color);
 }
 .about .about-content img{
   width: 100%;

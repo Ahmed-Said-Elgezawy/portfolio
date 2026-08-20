@@ -36,4 +36,8 @@ export const routes: Routes = [
       //  component:ContactComponent 
        loadComponent:()=> import('../app/contact/contact.component').then(c => c.ContactComponent),
     },
+   {
+    path: '**',
+    redirectTo: 'home' // أي رابط غير معروف يذهب للصفحة الرئيسية
+  }
 ];

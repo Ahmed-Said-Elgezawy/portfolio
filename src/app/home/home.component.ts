@@ -211,15 +211,15 @@ const partRight = document.querySelector(".part-right");
     scrollTrigger: {
       trigger: ".home",
       start: "top top",
-      end: "+=900", 
+      end: "+=1010", 
       scrub: true,
       pin: true,
       pinSpacing: true,
       anticipatePin: 1,
     }
   });
-tl1.to(myData, { x:"-190%"}, 0)
-   .to(partRight, { x:"120%"}, 0)
+tl1.to(myData, { x:"-190%" , duration: 10}, 0)
+   .to(partRight, { x:"120%" , duration: 10}, 0)
 
     }
 // ===================================
@@ -234,7 +234,7 @@ const secondItem = document.querySelector(".secondItem")
     scrollTrigger: {
       trigger: ".about",
       start: "top top",
-      end: "+=2500", 
+      end: "+=2550", 
       scrub: true,
       pin: true,
       pinSpacing: true,
@@ -244,6 +244,7 @@ const secondItem = document.querySelector(".secondItem")
 
  
     tl2.to(h1, { opacity: "0"}, )
+    .to(".about-content", { width: "100%" , height: "100%"}, )
     .to(firstItem, { y: "-50%" , opacity: "1"}, )
     .to(firstItem, { rotate: "0deg"}, )
     .to(secondItem, { y: "-50%" , opacity: "1"}, )

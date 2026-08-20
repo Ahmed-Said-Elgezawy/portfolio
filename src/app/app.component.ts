@@ -51,6 +51,7 @@ setTimeout(() => {
       tl.timeScale(2);
       tl.to('.section .wrapper',{ translateY: -300 ,duration:1},9)
       tl.to('.sectionanimation',{ height: 0 ,duration:1},9)
+      tl.to('.sectionanimation',{ display:'none' ,duration:1},10)
        tl.to('.flair',{ opacity: 1 ,scale:1, duration:0.4} , 1);
        tl.to('.flair',{ translateY: -150, duration:0.5} , 2);
        tl.to('.flip-inner',{ translateY: 0, duration:0} , 2);
@@ -260,6 +261,7 @@ window.addEventListener('scroll', () => {
   }else{
     header?.classList.remove("sticky")
   }
+
   
 
   if(window.innerWidth < 415){
